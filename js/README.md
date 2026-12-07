@@ -8,5 +8,3 @@ Desenvolvimento e redesign do website de uma fotógrafa, com o objetivo de apres
 - JavaScript
 
 **Estado:** Em desenvolvimento.
-
-Desenvolvido por David Macieira.

@@ -1,0 +1,763 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Isabel Macieira — Fotografia. Retratos, desporto, marcas e eventos na Póvoa de Varzim e Vila do Conde."
+    >
+
+    <title>Isabel Macieira — Fotografia</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- =========================================
+         HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-symbol">M</span>
+                <span>Isabel Macieira</span>
+            </a>
+
+            <!-- Navigation -->
+            <div class="nav-links">
+                <a href="#trabalho">Trabalho</a>
+                <a href="#precos">Preços</a>
+                <a href="#feedbacks">Feedbacks</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+
+                <div class="language-switch">
+                    <button class="active">PT</button>
+                    <button>EN</button>
+                </div>
+
+                <!-- Instagram -->
+                <a
+                    href="#"
+                    class="instagram-button"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="18" cy="6" r="0.8" fill="currentColor"/>
+                    </svg>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================= -->
+
+    <main>
+
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section class="hero container">
+
+            <!-- Hero Content -->
+            <div class="hero-content">
+
+                <span class="location">
+                    Póvoa de Varzim & Vila do Conde
+                </span>
+
+                <h1>
+                    Isabel<br>
+                    <em>Macieira</em>
+                </h1>
+
+                <span class="hero-subtitle">
+                    Fotografia
+                </span>
+
+                <p class="hero-description">
+                    Retratos, desporto, marcas e eventos — captados
+                    com luz natural e um olhar leve, entre o mar e a cidade.
+                </p>
+
+                <!-- Hero Buttons -->
+                <div class="hero-buttons">
+
+                    <a href="#precos" class="button button-dark">
+                        Ver preços →
+                    </a>
+
+                    <a href="#" class="button button-outline">
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Image -->
+            <div class="hero-image">
+
+                <img
+                    src="assets/images/hero-isabel.jpg"
+                    alt="Isabel Macieira, fotógrafa"
+                >
+
+                <span class="image-caption">
+                    Luz natural, sempre.
+                </span>
+
+            </div>
+
+
+            <!-- Scroll Indicator -->
+            <a href="#trabalho" class="hero-scroll">
+
+                <span>Desliza</span>
+
+                <span class="scroll-line"></span>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- =====================================
+             PORTFOLIO
+        ====================================== -->
+
+        <section class="portfolio container" id="trabalho">
+
+
+            <!-- Portfolio Header -->
+            <div class="portfolio-header reveal">
+
+                <div class="portfolio-heading">
+
+                    <span class="section-label">
+                        PORTFÓLIO
+                    </span>
+
+                    <h2>
+                        Trabalho <em>recente</em>
+                    </h2>
+
+                </div>
+
+
+                <!-- Portfolio Filters -->
+                <div class="portfolio-filters">
+
+                    <button
+                        class="filter-button active"
+                        data-filter="todos"
+                    >
+                        Todos
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="marcas"
+                    >
+                        Marcas
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="individual"
+                    >
+                        Individual
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="pares"
+                    >
+                        Pares
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="desporto"
+                    >
+                        Desporto
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Portfolio Gallery -->
+            <div class="portfolio-grid">
+
+
+                <!-- MARCAS -->
+                <article
+                    class="portfolio-item reveal"
+                    data-category="marcas"
+                >
+
+                    <div class="portfolio-image">
+
+                        <button
+                            class="image-trigger"
+                            data-full="assets/images/brands/1000039334.jpg"
+                            aria-label="Ampliar fotografia Produto na praia"
+                        >
+
+                            <img
+                                src="assets/images/brands/1000039334.jpg"
+                                alt="Fotografia de produto na praia"
+                                loading="lazy"
+                            >
+
+                            <span class="image-overlay">
+                                <span>Ver fotografia ↗</span>
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                    <div class="portfolio-info">
+
+                        <h3>Produto na praia</h3>
+
+                        <span>Marcas</span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- INDIVIDUAL -->
+                <article
+                    class="portfolio-item reveal"
+                    data-category="individual"
+                >
+
+                    <div class="portfolio-image">
+
+                        <button
+                            class="image-trigger"
+                            data-full="assets/images/individual/1000039248.jpg"
+                            aria-label="Ampliar fotografia Retrato natural"
+                        >
+
+                            <img
+                                src="assets/images/individual/1000039248.jpg"
+                                alt="Retrato individual ao ar livre"
+                                loading="lazy"
+                            >
+
+                            <span class="image-overlay">
+                                <span>Ver fotografia ↗</span>
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                    <div class="portfolio-info">
+
+                        <h3>Retrato natural</h3>
+
+                        <span>Individual</span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- DESPORTO -->
+                <article
+                    class="portfolio-item reveal"
+                    data-category="desporto"
+                >
+
+                    <div class="portfolio-image">
+
+                        <button
+                            class="image-trigger"
+                            data-full="assets/images/sports/1000039329.jpg"
+                            aria-label="Ampliar fotografia Em movimento"
+                        >
+
+                            <img
+                                src="assets/images/sports/1000039329.jpg"
+                                alt="Fotografia de futebol durante um jogo"
+                                loading="lazy"
+                            >
+
+                            <span class="image-overlay">
+                                <span>Ver fotografia ↗</span>
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                    <div class="portfolio-info">
+
+                        <h3>Em movimento</h3>
+
+                        <span>Desporto</span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PARES -->
+                <article
+                    class="portfolio-item reveal"
+                    data-category="pares"
+                >
+
+                    <div class="portfolio-image">
+
+                        <button
+                            class="image-trigger"
+                            data-full="assets/images/couples/1000039363.jpg"
+                            aria-label="Ampliar fotografia Entre momentos"
+                        >
+
+                            <img
+                                src="assets/images/couples/1000039363.jpg"
+                                alt="Sessão fotográfica a pares ao ar livre"
+                                loading="lazy"
+                            >
+
+                            <span class="image-overlay">
+                                <span>Ver fotografia ↗</span>
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                    <div class="portfolio-info">
+
+                        <h3>Entre momentos</h3>
+
+                        <span>Pares</span>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             LIGHTBOX
+        ====================================== -->
+
+        <dialog class="lightbox" id="lightbox">
+
+            <!-- Close Button -->
+            <button
+                class="lightbox-close"
+                aria-label="Fechar fotografia"
+                type="button"
+            >
+                &times;
+            </button>
+
+
+            <!-- Previous Image -->
+            <button
+                class="lightbox-prev"
+                aria-label="Fotografia anterior"
+                type="button"
+            >
+                &#8592;
+            </button>
+
+
+            <!-- Image Content -->
+            <div class="lightbox-content">
+
+                <img
+                    src=""
+                    alt=""
+                    class="lightbox-image"
+                >
+
+                <div class="lightbox-caption">
+
+                    <h3 class="lightbox-title"></h3>
+
+                    <span class="lightbox-category"></span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Next Image -->
+            <button
+                class="lightbox-next"
+                aria-label="Fotografia seguinte"
+                type="button"
+            >
+                &#8594;
+            </button>
+
+        </dialog>
+
+
+<section class="pricing section-padding" id="precos">
+    <div class="container">
+
+        <div class="section-header reveal">
+            <span class="section-eyebrow">INVESTIMENTO</span>
+            <h2>Serviços & <em>Preços</em></h2>
+            <p>
+                Cada sessão é pensada ao detalhe, para criar imagens
+                que contam histórias e preservam momentos.
+            </p>
+        </div>
+
+        <div class="pricing-list reveal">
+
+            <article class="pricing-item">
+                <div class="pricing-info">
+                    <span class="pricing-number">01</span>
+                    <div>
+                        <h3>Individual</h3>
+                        <p>Sessões individuais e retratos pessoais.</p>
+                    </div>
+                </div>
+                <span class="pricing-value">15€</span>
+            </article>
+
+            <article class="pricing-item">
+                <div class="pricing-info">
+                    <span class="pricing-number">02</span>
+                    <div>
+                        <h3>Casais</h3>
+                        <p>Registos naturais de momentos a dois.</p>
+                    </div>
+                </div>
+                <span class="pricing-value">20€</span>
+            </article>
+
+            <article class="pricing-item">
+                <div class="pricing-info">
+                    <span class="pricing-number">03</span>
+                    <div>
+                        <h3>Desporto</h3>
+                        <p>Cobertura fotográfica de equipas e eventos desportivos.</p>
+                    </div>
+                </div>
+                <span class="pricing-value">30€</span>
+            </article>
+
+            <article class="pricing-item">
+                <div class="pricing-info">
+                    <span class="pricing-number">04</span>
+                    <div>
+                        <h3>Eventos</h3>
+                        <p>Fotografia de eventos e momentos especiais.</p>
+                    </div>
+                </div>
+                <span class="pricing-value">90€</span>
+            </article>
+
+            <article class="pricing-item">
+                <div class="pricing-info">
+                    <span class="pricing-number">05</span>
+                    <div>
+                        <h3>Marcas</h3>
+                        <p>Conteúdo visual e fotografia para marcas.</p>
+                    </div>
+                </div>
+                <span class="pricing-value">Sob consulta</span>
+            </article>
+
+        </div>
+
+        <p class="pricing-note reveal">
+            Os valores apresentados são indicativos. Para projetos
+            personalizados, entra em contacto.
+        </p>
+
+    </div>
+</section>
+
+
+<section class="testimonials section-padding" id="feedbacks">
+    <div class="container">
+
+        <div class="testimonials-layout">
+
+            <div class="testimonials-sidebar reveal">
+                <span class="section-eyebrow">FEEDBACKS</span>
+                <h2>Palavras de quem <em>confia.</em></h2>
+                <p>
+                    Cada experiência é única. Estas são algumas
+                    das palavras de quem já trabalhou comigo.
+                </p>
+
+                <div class="testimonial-counter">
+                    <span id="testimonial-current">01</span>
+                    <span class="counter-line"></span>
+                    <span id="testimonial-total">05</span>
+                </div>
+            </div>
+
+            <div class="testimonials-content reveal">
+
+                <div class="testimonial-slider" aria-live="polite">
+
+                    <article class="testimonial-slide active">
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            Adorei a experiência! Uma excelente profissional,
+                            muito simpática, atenciosa e dedicada. As fotografias
+                            ficaram simplesmente lindas, captando cada momento
+                            de forma única e especial. Recomendo muito!
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <span class="author-dot"></span>
+                            <div>
+                                <h3>Matilde Rafael</h3>
+                                <span>Cliente</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            A VYBEHOUR agradece e destaca o excelente trabalho
+                            e profissionalismo demonstrados! A dedicação,
+                            criatividade e atenção ao detalhe refletem-se na
+                            qualidade incrível das fotografias. É um prazer
+                            contar com profissionais tão talentosos, que
+                            conseguem captar a essência de cada momento.
+                            Sem dúvida, uma parceria que recomendamos!
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <span class="author-dot"></span>
+                            <div>
+                                <h3>VYBEHOUR</h3>
+                                <span>Marca</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            Gostei muito das fotografias! Ficaram muito bonitas
+                            e conseguiram captar vários momentos do jogo.
+                            Foi muito bom poder recordar estes momentos através
+                            das fotos. Obrigada pelo teu trabalho, pela atenção
+                            e pela dedicação. Recomendo muito!
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <span class="author-dot"></span>
+                            <div>
+                                <h3>Beatriz Gonçalves</h3>
+                                <span>Cliente</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            Gostei mesmo muito da experiência! Foi tudo feito
+                            com muito carinho e profissionalismo. É uma pessoa
+                            super simpática, atenciosa e que nos deixa à vontade.
+                            As fotografias ficaram lindas, adorei o resultado
+                            final! Sem dúvida, uma experiência a repetir e que
+                            recomendo de coração!
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <span class="author-dot"></span>
+                            <div>
+                                <h3>Margarida Santos</h3>
+                                <span>Cliente</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            É muito querida, simpática e atenciosa. Gosto muito
+                            dela e do trabalho dela, as fotografias ficaram
+                            mesmo bonitas. É uma excelente fotógrafa e nota-se
+                            que gosta mesmo do que faz. Recomendo sem dúvida!
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <span class="author-dot"></span>
+                            <div>
+                                <h3>Núria Araújo</h3>
+                                <span>Cliente</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="testimonial-controls">
+                    <div class="testimonial-dots">
+                        <button class="testimonial-dot active"
+                            aria-label="Ver testemunho 1" data-index="0"></button>
+                        <button class="testimonial-dot"
+                            aria-label="Ver testemunho 2" data-index="1"></button>
+                        <button class="testimonial-dot"
+                            aria-label="Ver testemunho 3" data-index="2"></button>
+                        <button class="testimonial-dot"
+                            aria-label="Ver testemunho 4" data-index="3"></button>
+                        <button class="testimonial-dot"
+                            aria-label="Ver testemunho 5" data-index="4"></button>
+                    </div>
+
+                    <div class="testimonial-arrows">
+                        <button class="testimonial-arrow" id="testimonial-prev"
+                            aria-label="Testemunho anterior">
+                            ←
+                        </button>
+                        <button class="testimonial-arrow" id="testimonial-next"
+                            aria-label="Testemunho seguinte">
+                            →
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="about section-padding" id="sobre">
+    <div class="container">
+
+        <div class="about-layout">
+
+            <div class="about-image reveal">
+                <img
+                    src="assets/images/about-isabel.jpg"
+                    alt="Isabel Macieira, fotógrafa"
+                    loading="lazy"
+                >
+
+                <span class="about-image-caption">
+                    POR TRÁS DA CÂMARA
+                </span>
+            </div>
+
+            <div class="about-content reveal">
+
+                <span class="section-eyebrow">SOBRE MIM</span>
+
+                <h2>
+                    Olá, sou a <em>Isabel.</em>
+                </h2>
+
+                <div class="about-divider"></div>
+
+                <p class="about-intro">
+                    A fotografia é a minha forma de observar o mundo,
+                    guardar momentos e contar histórias através de imagens.
+                </p>
+
+                <p class="about-description">
+                    Gosto de captar pessoas, emoções e detalhes de forma
+                    natural e espontânea. Acredito que as melhores
+                    fotografias são aquelas que conseguem transmitir
+                    aquilo que se sentiu naquele momento.
+                </p>
+
+                <p class="about-description">
+                    Cada sessão é uma experiência única, pensada para
+                    criar imagens autênticas e cheias de significado.
+                </p>
+
+                <div class="about-signature">
+                    Isabel Macieira
+                </div>
+
+                <span class="about-role">
+                    FOTÓGRAFA
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+    </main>
+
+
+</body>
+</html>
